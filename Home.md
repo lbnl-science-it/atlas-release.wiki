@@ -78,7 +78,7 @@ vi $WORKDIR/atlas/atlas_settings.yaml
 Below is a dictionary of parameters that can be fine-tuned in the yaml file. Parameters not listed are for internal testing purposes and we recommend not to modify them. If you have specific needs, please contact our team for more details. 
 * start_year: simulation start year, for SFB simulation, the start year should be set to 2017 (Note that the start year also gets simulated)
 * end_year: simulation end year
-* vehicle_ownership_freq: simulation time step in years, can be 1 or 2
+* vehicle_ownership_freq: simulation time step in years, in this implementation, it needs to be 2 because ATLAS runs biannually. 
 * container_manager: If you are in High Performance Computing (HPC) cluster environment, put "singularity" here; If you are in Amazon Web Service (AWS), Google Cloud, or Mac environments, put "docker" here. 
 * pull_latest: whether to pull the latest container when launching ATLAS run, default = TRUE
 * atlas_adscen: name of ADOPT scenario to be used (you can find corresponding folder names under $WORKDIR/atlas/atlas_input/adopt); available options include: example = for tutorial run only, baseline = central base case; ess_cons = assuming staganating battery price (conservative case), zev_mandate = assuming 2035 zero-emission vehicles mandate (aggressive case)
