@@ -47,12 +47,9 @@ Note that requirements.txt can be found in this git repo.
 
 ## prepare inputs
 
-### extract population data from DEMOS
-data_clean.py
+Inputs are obtained from the population evolution model Demographic Microsimulator (DEMOS) (Sun et al. 2023), running within the land use development model UrbanSim (Waddell et al. 2007), and the national vehicle technology and sales model Automotive Deployment Options Projection Tool (ADOPT) (Brooker et al. 2015). The calibrated model outputs from these two models can be obtained by contacting Dr. Jin (ljin@lbl.gov). 
 
-### preprocessing ADOPT
-
-## example runs
+Example inputs are provided to test run ATLAS in the following step by step tutorial. Please note that the example datasets are not calibrated data and should be used only for demonstration purposes.
 
 Go to your working folder that you cloned ATLAS code, $WORKDIR. Then download data from [here](https://www.dropbox.com/scl/fo/f96clg7z6xffrmxrx7olz/AO8woF0ynmTOGqMTAUBWgAs?rlkey=cz9ja685zvzhwnhlk0rtgwirz&st=0ne03luv&dl=0), and store them in correponsponding paths under $WORKDIR/atlas. Some of the files are needed for both real and example ATLAS simulations, including:
 ```
